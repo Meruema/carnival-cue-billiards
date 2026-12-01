@@ -1,0 +1,73 @@
+{
+  "type": "Sugeno-style fuzzy controller (AND = min, weighted-average defuzzification)",
+  "inputs": {
+    "accuracy_pct": {
+      "Low": {
+        "left_shoulder": [
+          40,
+          60
+        ]
+      },
+      "Medium": {
+        "triangle": [
+          40,
+          65,
+          90
+        ]
+      },
+      "High": {
+        "right_shoulder": [
+          70,
+          90
+        ]
+      }
+    },
+    "seconds_per_ball": {
+      "Fast": {
+        "left_shoulder": [
+          5,
+          10
+        ]
+      },
+      "Normal": {
+        "triangle": [
+          5,
+          10,
+          15
+        ]
+      },
+      "Slow": {
+        "right_shoulder": [
+          10,
+          15
+        ]
+      }
+    }
+  },
+  "rules_difficulty_change": {
+    "Low": {
+      "Slow": -20,
+      "Normal": -10,
+      "Fast": -5
+    },
+    "Medium": {
+      "Slow": -5,
+      "Normal": 0,
+      "Fast": 5
+    },
+    "High": {
+      "Slow": 0,
+      "Normal": 10,
+      "Fast": 20
+    }
+  },
+  "difficulty": {
+    "start": 50,
+    "min": 0,
+    "max": 100
+  },
+  "outputs": {
+    "target_time_s": "20 - 0.12 * difficulty",
+    "round3_time_s": "100 - 0.4 * difficulty"
+  }
+}

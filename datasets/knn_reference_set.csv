@@ -1,0 +1,13 @@
+accuracy_pct,seconds_per_ball,final_difficulty,tier
+30,20,15,Beginner
+40,16,25,Beginner
+45,18,30,Beginner
+50,14,35,Beginner
+60,11,45,Regular
+65,10,50,Regular
+70,9,55,Regular
+75,8,60,Regular
+80,7,70,Pro
+85,6,75,Pro
+90,5,80,Pro
+95,4,90,Pro
