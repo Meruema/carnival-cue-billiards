@@ -1,0 +1,77 @@
+{
+ "fuzzy_min": -20.0,
+ "fuzzy_max": 20.0,
+ "fuzzy_dead_points": 0,
+ "fuzzy_grid_points": 12221,
+ "fuzzy_monotonic_violations": 36,
+ "ex_bad": -20.0,
+ "ex_avg": 0.0,
+ "ex_good": 20.0,
+ "round3_easy_s": 100.0,
+ "round3_hard_s": 60.0,
+ "target_easy_s": 20.0,
+ "target_hard_s": 8.0,
+ "knn_loo_acc": 1.0,
+ "knn_loo_cm": [
+  [
+   4,
+   0,
+   0
+  ],
+  [
+   0,
+   4,
+   0
+  ],
+  [
+   0,
+   0,
+   4
+  ]
+ ],
+ "knn_syn_acc": 0.98,
+ "knn_syn_cm": [
+  [
+   99,
+   1,
+   0
+  ],
+  [
+   0,
+   99,
+   1
+  ],
+  [
+   0,
+   4,
+   96
+  ]
+ ],
+ "knn_prec": [
+  1.0,
+  0.9519230769230769,
+  0.9896907216494846
+ ],
+ "knn_rec": [
+  0.99,
+  0.99,
+  0.96
+ ],
+ "knn_f1": [
+  0.9949748743718593,
+  0.9705882352941176,
+  0.9746192893401014
+ ],
+ "knn_macro_f1": 0.9800607996686929,
+ "target_picks": 19143,
+ "target_immediate_repeats": 993,
+ "target_counts": [
+  3280,
+  3208,
+  3174,
+  3175,
+  3228,
+  3078
+ ],
+ "target_max_min_ratio": 1.0656270305393112
+}
